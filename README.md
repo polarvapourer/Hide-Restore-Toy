@@ -2,6 +2,11 @@
 
 A small toy based on an idea from a preprint, "Coding Agents Can Hide and Restore Facts in Model Weights" (Aluguvelly, 2026, arXiv:2612.15395). The paper has not been peer reviewed. This repo is my own toy built from the paper's idea. It is not the paper's experiment and it does not reproduce its results.
 
+## Download
+
+- [Download HideRestoreToy.exe](https://github.com/polarvapourer/Hide-Restore-Toy/releases/download/v1.0.0/HideRestoreToy.exe)
+- [View the latest release](https://github.com/polarvapourer/Hide-Restore-Toy/releases/latest)
+
 ## What it shows
 
 A memory stores 100 key and answer pairs. Two edits hide 10 of the facts:
@@ -58,8 +63,8 @@ The second command prints `all checks passed`.
 
 ## Reference
 
-Aluguvelly, A.G. (2026) Coding Agents Can Hide and Restore Facts in Model Weights. arXiv preprint arXiv:2612.15395. https://arxiv.org/abs/2612.15395
+Aluguvelly, A.G. (2026) Coding Agents Can Hide and Restore Facts in Model Weights. arXiv preprint arXiv:2612.15395. [Coding Agents Can Hide and Restore Facts in Model Weights Paper](https://arxiv.org/abs/2612.15395)
 
-## Licence
+## License
 
 MIT. See the [LICENSE](https://github.com/polarvapourer/Hide-Restore-Toy/blob/main/LICENSE).
