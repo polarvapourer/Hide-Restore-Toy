@@ -62,4 +62,4 @@ Aluguvelly, A.G. (2026) Coding Agents Can Hide and Restore Facts in Model Weight
 
 ## Licence
 
-MIT. See the LICENSE file.
+MIT. See the [LICENSE](https://github.com/polarvapourer/Hide-Restore-Toy/blob/main/LICENSE).
