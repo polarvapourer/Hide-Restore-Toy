@@ -1,0 +1,12 @@
+# a private folder of installed packages
+.venv/
+# python's temporary files
+__pycache__/
+*.pyc
+# files that may hold secrets
+.env
+# editor folders
+.idea/
+.vscode/
+# logs
+*.log
